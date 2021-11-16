@@ -6,6 +6,7 @@ Ideas/todos:
 - conditioning on digits
 - interpolate one-hot encodings to see if we get intermediate ”digits”
 - conditioning on colors
+- train until the loss plateaus... or use stopping criterior
 
 
 For coloured MNIST:
